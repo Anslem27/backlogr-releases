@@ -1,3 +1,11 @@
+<a href="">
+  <h1 align="center" >
+    <img src="assets/pro_light.png" alt=""  style="width:200px"/>
+      <!-- <br/> -->
+   <!-- backlogr -->
+  </h1>
+</a>
+
 # Backlogr Desktop Releases
 
 This repository is only used to host the public binaries for the **Backlogr Desktop App**.
